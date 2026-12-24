@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Enes Sönmez, backend developer">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10221f"/><stop offset="1" stop-color="#24564a"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <g fill="none" stroke="#8fe0ac" stroke-opacity=".45" stroke-width="2.5">
+    <path d="M860 150H1110M860 150 910 75M960 150 1010 75M1060 150 1110 75M910 225 960 150M1010 225 1060 150"/>
+  </g>
+  <g fill="#8fe0ac">
+    <circle cx="860" cy="150" r="11"/><circle cx="960" cy="150" r="7"/><circle cx="1060" cy="150" r="7"/><circle cx="1110" cy="150" r="7"/>
+  </g>
+  <g fill="#1b3f37" stroke="#8fe0ac" stroke-width="2.5">
+    <circle cx="910" cy="75" r="15"/><circle cx="1010" cy="75" r="15"/><circle cx="1110" cy="75" r="15"/><circle cx="910" cy="225" r="15"/><circle cx="1010" cy="225" r="15"/>
+  </g>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="70" y="150" font-size="68" font-weight="700" fill="#fff">Enes Sönmez</text>
+    <text x="72" y="204" font-size="31" fill="#c4e6d3">Backend developer · .NET, and lately Swift</text>
+  </g>
+</svg>
