@@ -1,5 +1,3 @@
-<img src="assets/header.svg" width="100%" alt="Enes Sönmez, backend developer: .NET, and lately Swift">
-
 # Hi, I'm Enes 👋
 
 I build backend systems with **.NET**: microservices, event-driven architecture and LLM integrations that keep working when a provider doesn't. Lately I also write a native Mac app in **Swift**. Based in Istanbul.
